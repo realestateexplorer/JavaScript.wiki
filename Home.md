@@ -1,3 +1,5 @@
+[JavaScript Interview Prep: Functions, Closures, Currying](https://www.youtube.com/watch?v=tbqVqP5ilzQ)
+
 [Javascript Interview Questions](https://www.youtube.com/playlist?list=PLKhlp2qtUcSaCVJEt4ogEFs6I41pNnMU5)
 
 [Javascript Interview Questions  Promises  - Polyfills, Callbacks, Async/await, Output Based, etc
