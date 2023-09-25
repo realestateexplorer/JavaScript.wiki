@@ -27,22 +27,21 @@ console.log("Executed now");
 ### }
 
 ### init();
+### console.log("Executed after the 1st log and before the 2 delays");
+***
+### var wait = (ms) => {
+###     const start = Date.now();
+###     let now = start;
+###     while (now - start < ms) {
+###       now = Date.now();
+###     }
+### }
+
+### console.log("Executed now");
+### wait(1000);
+### console.log("Executed after 1 second");
 
 ***
-
-`console.log("Executed after the 1st log and before the 2 delays");`
-
-`var wait = (ms) => {`
-    `const start = Date.now();`
-    `let now = start;`
-    `while (now - start < ms) {`
-      `now = Date.now();`
-    `}`
-`}`
-
-console.log("Executed now");
-wait(1000);
-console.log("Executed after 1 second");
 
 [JavaScript Interview Prep: Functions, Closures, Currying](https://www.youtube.com/watch?v=tbqVqP5ilzQ)
 
