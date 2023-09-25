@@ -6,25 +6,29 @@ console.log("Executed now");
 ###     console.log("Executed after 1 second");
 ### }, 1000);
 
-**function delay(milliseconds){**
-    **return new Promise(resolve => {**
-        **setTimeout(resolve, milliseconds);**
-    **});**
-**}**
+***
 
-`async function init(){`
-    `console.log("Executed now");`
+### function delay(milliseconds){
+###     return new Promise(resolve => {
+###         setTimeout(resolve, milliseconds);
+###     });
+### }
 
-    `await delay(1000);`
+### async function init(){
+###     console.log("Executed now");
 
-    `console.log("Executed after 1 second wait");`
+###     await delay(1000);
 
-    `await delay(1000);`
+###     console.log("Executed after 1 second wait");
 
-    `console.log("Executed after 2 seconds wait");`
-`}`
+###     await delay(1000);
 
-`init();`
+###     console.log("Executed after 2 seconds wait");
+### }
+
+### init();
+
+***
 
 `console.log("Executed after the 1st log and before the 2 delays");`
 
