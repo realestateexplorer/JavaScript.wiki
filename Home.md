@@ -6,11 +6,11 @@ console.log("Executed now");
 ###     console.log("Executed after 1 second");
 ### }, 1000);
 
-`function delay(milliseconds){`
-    `return new Promise(resolve => {`
-        `setTimeout(resolve, milliseconds);`
-    `});`
-`}`
+**function delay(milliseconds){**
+    **return new Promise(resolve => {**
+        **setTimeout(resolve, milliseconds);**
+    **});**
+**}**
 
 `async function init(){`
     `console.log("Executed now");`
