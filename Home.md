@@ -1,10 +1,10 @@
 [How to Wait 1 Second in JavaScript [Easy Guide]](https://alvarotrigo.com/blog/wait-1-second-javascript/)
 console.log("Executed now");
 
-`// 1 second delay`
-`setTimeout(function(){`
-    `console.log("Executed after 1 second");`
-`}, 1000);`
+### // 1 second delay
+### setTimeout(function(){
+###     console.log("Executed after 1 second");
+### }, 1000);
 
 `function delay(milliseconds){`
     `return new Promise(resolve => {`
