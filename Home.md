@@ -1,3 +1,45 @@
+[How to Wait 1 Second in JavaScript [Easy Guide]](https://alvarotrigo.com/blog/wait-1-second-javascript/)
+console.log("Executed now");
+
+`// 1 second delay`
+`setTimeout(function(){`
+    `console.log("Executed after 1 second");`
+`}, 1000);`
+
+`function delay(milliseconds){`
+    `return new Promise(resolve => {`
+        `setTimeout(resolve, milliseconds);`
+    `});`
+`}`
+
+`async function init(){`
+    `console.log("Executed now");`
+
+    `await delay(1000);`
+
+    `console.log("Executed after 1 second wait");`
+
+    `await delay(1000);`
+
+    `console.log("Executed after 2 seconds wait");`
+`}`
+
+`init();`
+
+`console.log("Executed after the 1st log and before the 2 delays");`
+
+`var wait = (ms) => {`
+    `const start = Date.now();`
+    `let now = start;`
+    `while (now - start < ms) {`
+      `now = Date.now();`
+    `}`
+`}`
+
+console.log("Executed now");
+wait(1000);
+console.log("Executed after 1 second");
+
 [JavaScript Interview Prep: Functions, Closures, Currying](https://www.youtube.com/watch?v=tbqVqP5ilzQ)
 
 [Javascript Interview Questions](https://www.youtube.com/playlist?list=PLKhlp2qtUcSaCVJEt4ogEFs6I41pNnMU5)
