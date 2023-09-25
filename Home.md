@@ -10,3 +10,10 @@
 [Javascript Interview Questions ( Call, Bind and Apply ) - Polyfills, Output Based, Explicit Binding](https://www.youtube.com/watch?v=VkmUOktYDAU&list=PLKhlp2qtUcSaCVJEt4ogEFs6I41pNnMU5&index=8)
 
 [Javascript Interview Questions ( Call, Bind and Apply ) - Polyfills, Output Based, Explicit Binding](https://roadsidecoder.hashnode.dev/javascript-interview-questions-call-bind-and-apply-polyfills-output-based-explicit-binding)
+
+[Javascript Interview Questions ( 'this' Keyword ) - Output Based, Scope, Implicit Binding, etc](https://www.youtube.com/watch?v=rv7Q11KWmKU&list=PLKhlp2qtUcSaCVJEt4ogEFs6I41pNnMU5&index=7)
+[Javascript Interview Questions ( 'this' Keyword ) - Output Based, Scope, Implicit Binding, etc](https://roadsidecoder.hashnode.dev/javascript-interview-questions-this-keyword-output-based-scope-implicit-binding-etc)
+[Javascript Interview Questions ( Debouncing and Throttling ) - Implementation, Examples etc](https://www.youtube.com/watch?v=kCfTEoeQvQw&list=PLKhlp2qtUcSaCVJEt4ogEFs6I41pNnMU5&index=10)
+[https://roadsidecoder.hashnode.dev/](https://roadsidecoder.hashnode.dev/)
+
+[RoadsideCoder](https://www.youtube.com/@RoadsideCoder)
